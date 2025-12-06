@@ -20,7 +20,8 @@ class Vector:
         return Vector(self.x *other.x , self.y * other.y)
 
 v1 = Vector(2, 3)
-v2 = Vector(4, 1)
+v2 = Vector(4, 1
+            )
 
 print(v1 + v2)   # Vector(6, 4)
 print(v1 - v2)   # Vector(-2, 2)
